@@ -1,0 +1,10 @@
+Welcome to the Bestiary wiki!
+
+Here we will try to track all the experiments that we will do.
+
+## Working tools
+* Canban : https://yoanndufresne.framaboard.org/?controller=BoardViewController&action=show&project_id=3
+* This wiki
+
+## Links
+* Publication of wordborhood : https://hal.archives-ouvertes.fr/hal-01360482
