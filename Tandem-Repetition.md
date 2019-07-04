@@ -6,6 +6,6 @@ In the context of this wiki, tandem repetition for a word means a repetition n t
 
 acbacbacbacbacbacb
 
-We have here a tandem repetition of the acb sequence 4 times.
+We have here a tandem repetition of the _acb_ sequence 4 times.
 
-If in particular the letter sequence contains all the letters of the proposed alphabet (in this example, it would be abc), then the density of the levenshtein neighbourhood for this word is as high as possible for a word of this size.
+If in particular the letter sequence contains all the letters of the proposed alphabet (in this example, it would be _abc_), then the density of the levenshtein neighbourhood for this word is as high as possible for a word of this size.
