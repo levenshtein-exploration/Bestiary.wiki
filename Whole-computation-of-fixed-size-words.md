@@ -6,4 +6,4 @@
 
 ## Results
 
-All the visualization are available [https://levenshtein-exploration.github.io/Leviewer/](here)
+All the visualization are available [here](https://levenshtein-exploration.github.io/Leviewer/)
