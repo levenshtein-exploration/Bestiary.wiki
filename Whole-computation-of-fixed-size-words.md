@@ -1,8 +1,9 @@
-Here we compute datasets for fixed alphabet size and fixed word length.
-All the words of that size on this alphabet are computed for k from 1 to 7.
+## Parameters
 
-Here, the goal is to provide an extensive dataset for exploration.
+* Fixed alphabet size [2, 3, 4]
+* Small word length [1 .. 10]
+* k variation using computable dula [1 .. 7]
 
-## Status
+## Results
 
-Computation in progress.
+All the visualization are available [https://levenshtein-exploration.github.io/Leviewer/](here)
