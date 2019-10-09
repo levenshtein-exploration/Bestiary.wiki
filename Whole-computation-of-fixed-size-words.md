@@ -7,3 +7,5 @@
 ## Results
 
 All the visualization are available [here](https://levenshtein-exploration.github.io/Leviewer/)
+
+If you want to reproduce the results, the scripts are [here](https://github.com/levenshtein-exploration/Bestiary/blob/master/Snakefile)
